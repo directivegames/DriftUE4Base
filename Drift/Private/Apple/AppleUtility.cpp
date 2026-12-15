@@ -12,6 +12,12 @@
 
 #include "AppleUtility.h"
 
+#if PLATFORM_MAC
+#include "Mac/MacSystemIncludes.h"
+#elif PLATFORM_IOS
+#include "IOS/IOSSystemIncludes.h"
+#endif
+
 #if PLATFORM_IOS
 #include <sys/sysctl.h>
 #endif // PLATFORM_IOS

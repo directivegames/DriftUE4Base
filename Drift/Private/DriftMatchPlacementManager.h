@@ -40,7 +40,7 @@ struct FDriftMatchPlacement : IDriftMatchPlacement
     FString ToString() const override
 	{
 	    return FString::Printf(TEXT("MatchPlacementId: %s, MapName: %s, PlayerId: %d, MaxPlayers: %d, MatchPlacementStatus: %d, CustomData: %s, ConnectionString: %s, ConnectionOptions: %s"),
-	        *MatchPlacementId, *MapName, PlayerId, MaxPlayers, MatchPlacementStatus, *CustomData, *ConnectionString, *ConnectionOptions);
+	        *MatchPlacementId, *MapName, PlayerId, MaxPlayers, (int32)MatchPlacementStatus, *CustomData, *ConnectionString, *ConnectionOptions);
 	}
 
 	FString MatchPlacementId;

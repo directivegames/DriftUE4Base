@@ -6,10 +6,12 @@
 //  Copyright (c) 2013-2014 Sam Soffes. All rights reserved.
 //
 
-#if 0
-@import Foundation;
-@import Security;
+#if PLATFORM_MAC
+#include "Mac/MacSystemIncludes.h"
+#elif PLATFORM_IOS
+#include "IOS/IOSSystemIncludes.h"
 #endif
+#import <Security/Security.h>
 
 #if __IPHONE_7_0 || __MAC_10_9
 	// Keychain synchronization available at compile time

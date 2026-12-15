@@ -7,6 +7,7 @@
 
 
 #include "Apple/SSKeychain/SSKeychain.h"
+#include "Apple/AppleStringUtils.h"
 
 
 AppleSecureStorage::AppleSecureStorage(const FString& productName, const FString& serviceName)
